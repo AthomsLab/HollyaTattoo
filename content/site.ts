@@ -71,8 +71,8 @@ export const siteConfig: SiteConfig = {
   tattooLocationHeading:
     "Tatouage au Fenouiller, à 10 minutes de Saint-Gilles-Croix-de-Vie",
   mapsQuery: "15 Rue des Carrières, 85800 Le Fenouiller",
-  phone: "+33687357867",
-  phoneDisplay: "+33 6 87 35 78 67",
+  phone: "+33675747902",
+  phoneDisplay: "+33 6 75 74 79 02",
   email: "hollyatatoo@gmail.com",
   socials: {
     instagram: "https://www.instagram.com/hollya_tattoo/",
