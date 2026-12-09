@@ -16,6 +16,13 @@ export const galleryImages: GalleryImage[] = [
     height: 800,
   },
   {
+    src: "/images/gallery/astro_boy.webp",
+    alt: "Tatouage Astro Boy fine line sur le bras",
+    tags: ["fine line", "dark-pop"],
+    width: 768,
+    height: 1024,
+  },
+  {
     src: "/images/gallery/papillons.webp",
     alt: "Tatouage deux papillons fine line sur le bras",
     tags: ["fine line", "animal"],
@@ -34,6 +41,13 @@ export const galleryImages: GalleryImage[] = [
     alt: "Tatouage tigre blackwork sur l'avant-bras",
     tags: ["blackwork", "animal"],
     width: 576,
+    height: 1024,
+  },
+  {
+    src: "/images/gallery/leopard_avant_bras.webp",
+    alt: "Tatouage tête de léopard rugissant, taches en cœur et étoiles, sur l'avant-bras",
+    tags: ["dark-pop", "animal"],
+    width: 768,
     height: 1024,
   },
   {
@@ -58,6 +72,13 @@ export const galleryImages: GalleryImage[] = [
     height: 800,
   },
   {
+    src: "/images/gallery/meduse_cote.webp",
+    alt: "Tatouage méduse, lune, planètes et trèfles fine line sur les côtes",
+    tags: ["fine line", "fantaisie"],
+    width: 768,
+    height: 1024,
+  },
+  {
     src: "/images/gallery/butterfly.webp",
     alt: "Tatouage cascade de 3 papillons - fine line symétrique et fluide",
     tags: ["fine line", "animal"],
@@ -79,6 +100,13 @@ export const galleryImages: GalleryImage[] = [
     height: 1280,
   },
   {
+    src: "/images/gallery/baiser_crane.webp",
+    alt: "Tatouage femme qui embrasse un crâne, blackwork sur l'avant-bras",
+    tags: ["blackwork", "fine line"],
+    width: 768,
+    height: 1024,
+  },
+  {
     src: "/images/gallery/dragon.webp",
     alt: "Tatouage dragon et soleil fine line sur l'avant-bras",
     tags: ["fine line", "fantaisie"],
@@ -95,6 +123,13 @@ export const galleryImages: GalleryImage[] = [
   {
     src: "/images/gallery/flowers_arm.webp",
     alt: "Tatouage floral roses et pivoines sur l'avant-bras",
+    tags: ["floral", "fine line"],
+    width: 768,
+    height: 1024,
+  },
+  {
+    src: "/images/gallery/fleurs_jambe.webp",
+    alt: "Tatouage composition florale sur toute la jambe - rose, hibiscus, pivoine, lys et tulipe",
     tags: ["floral", "fine line"],
     width: 768,
     height: 1024,
@@ -121,6 +156,13 @@ export const galleryImages: GalleryImage[] = [
     height: 1024,
   },
   {
+    src: "/images/gallery/trait_epaule_cou.webp",
+    alt: "Tatouage trait abstrait blackwork du bras à l'épaule jusqu'au cou",
+    tags: ["blackwork", "abstrait"],
+    width: 768,
+    height: 1024,
+  },
+  {
     src: "/images/gallery/sun.webp",
     alt: "Tatouage soleil au visage fine line sur le bras",
     tags: ["fine line", "symbolique"],
@@ -140,6 +182,13 @@ export const galleryImages: GalleryImage[] = [
     tags: ["réaliste", "animal"],
     width: 600,
     height: 800,
+  },
+  {
+    src: "/images/gallery/bts_fleurs_rouges.webp",
+    alt: "Tatouage logo BTS avec fleurs rouges, lotus et nœud fine line sur l'avant-bras",
+    tags: ["fine line", "floral"],
+    width: 768,
+    height: 1024,
   },
   {
     src: "/images/gallery/mont_fuji.webp",
@@ -163,6 +212,13 @@ export const galleryImages: GalleryImage[] = [
     height: 1280,
   },
   {
+    src: "/images/gallery/serpent_avant_bras.webp",
+    alt: "Tatouage serpent ondulant à écailles fines sur l'avant-bras",
+    tags: ["fine line", "animal"],
+    width: 768,
+    height: 1024,
+  },
+  {
     src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/fleurs-BUsNUNbbX0PIyYAyLO6iDSVm7syX27.jpg",
     alt: "Tatouage floral avec motifs décoratifs et rubans ondulés",
     tags: ["floral", "fine line"],
@@ -182,6 +238,13 @@ export const galleryImages: GalleryImage[] = [
     tags: ["fine line", "lettrage"],
     width: 600,
     height: 800,
+  },
+  {
+    src: "/images/gallery/silhouette_femme.webp",
+    alt: "Tatouage silhouette féminine minimaliste sur le bras",
+    tags: ["fine line", "minimaliste"],
+    width: 768,
+    height: 1024,
   },
   {
     src: "/images/gallery/bonhomme.webp",
@@ -205,6 +268,13 @@ export const galleryImages: GalleryImage[] = [
     height: 1280,
   },
   {
+    src: "/images/gallery/lika_lettrage.webp",
+    alt: "Tatouage prénom \"Lika\" avec ornements et rose, à l'arrière du bras",
+    tags: ["lettrage", "floral"],
+    width: 768,
+    height: 1024,
+  },
+  {
     src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/HollyBw-y4kV58IJQ35EVqYOfBqSJtUCvNmKxP.jpg",
     alt: "Holly tatouant en noir et blanc - détail du travail",
     tags: ["artiste", "travail"],
@@ -222,6 +292,13 @@ export const galleryImages: GalleryImage[] = [
     src: "/images/gallery/new_shop.webp",
     alt: "Accueil du studio Holly Tattoo au Fenouiller, miroir ondulé et fauteuil",
     tags: ["studio"],
+    width: 768,
+    height: 1024,
+  },
+  {
+    src: "/images/gallery/coeur_cou.webp",
+    alt: "Tatouage cœur floral fine line sur la gorge",
+    tags: ["fine line", "floral"],
     width: 768,
     height: 1024,
   },

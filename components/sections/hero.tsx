@@ -79,7 +79,7 @@ export function HeroSection() {
                     className="rounded-2xl shadow-lg"
                   />
                 </div>
-                {/* Right column - japan_btc against the mosaic */}
+                {/* Right column - aligned with the mosaic */}
                 <ZoomableImage
                   src={heroExtendedImages[1].src}
                   alt={heroExtendedImages[1].alt}
