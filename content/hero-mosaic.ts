@@ -17,16 +17,16 @@ export type HeroExtendedImage = {
 
 export const heroExtendedImages: HeroExtendedImage[] = [
   {
-    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/miroir-0Noypiy7xKgKdrcV4PVKJdKvrAAmqI.jpg",
-    alt: "Tatouage gothique - tour et chapelle architecturale fine line",
-    width: 960,
-    height: 1280,
+    src: "/images/gallery/trait_epaule_cou.webp",
+    alt: "Tatouage trait abstrait blackwork du bras à l'épaule jusqu'au cou",
+    width: 768,
+    height: 1024,
   },
   {
-    src: "/images/gallery/japan_btc.webp",
-    alt: "Tatouage personnage japonais avec bun ears - style dark-pop",
-    width: 600,
-    height: 800,
+    src: "/images/gallery/astro_boy.webp",
+    alt: "Tatouage Astro Boy fine line sur le bras",
+    width: 768,
+    height: 1024,
   },
 ]
 
@@ -46,19 +46,18 @@ export const heroMosaicLeftColumn: HeroMosaicImage[] = [
     priority: false,
   },
   {
-    src: "/images/gallery/dragon.webp",
-    alt: "Tatouage dragon et soleil fine line sur l'avant-bras",
+    src: "/images/gallery/meduse_cote.webp",
+    alt: "Tatouage méduse, lune, planètes et trèfles fine line sur les côtes",
     width: 768,
     height: 1024,
     priority: false,
   },
   {
-    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/fleurs-BUsNUNbbX0PIyYAyLO6iDSVm7syX27.jpg",
-    alt: "Tatouage floral avec motifs décoratifs et rubans",
-    width: 480,
-    height: 640,
+    src: "/images/gallery/fleurs_jambe.webp",
+    alt: "Tatouage composition florale sur toute la jambe - rose, hibiscus, pivoine, lys et tulipe",
+    width: 768,
+    height: 1024,
     priority: false,
-    zoomScale: 1.35,
   },
 ]
 

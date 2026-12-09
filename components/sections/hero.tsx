@@ -66,7 +66,7 @@ export function HeroSection() {
             
             {/* Two images below CTAs - 2-column grid matching mosaic tile widths */}
             {heroExtendedImages.length >= 2 && (
-              <div className="mt-8 grid grid-cols-2 gap-3 justify-self-end">
+              <div className="mt-8 grid grid-cols-2 items-start gap-3 justify-self-end">
                 {/* Left column - offset down for mosaic rhythm */}
                 <div className="pt-12">
                   <ZoomableImage
@@ -76,10 +76,11 @@ export function HeroSection() {
                     height={heroExtendedImages[0].height}
                     sizes="(max-width: 1024px) 25vw, 300px"
                     zoomScale={heroExtendedImages[0].zoomScale}
-                    className="rounded-2xl shadow-lg"
+                    className="relative aspect-[3/4] rounded-2xl shadow-lg"
+                    imageClassName="absolute inset-0 h-full w-full object-cover"
                   />
                 </div>
-                {/* Right column - japan_btc against the mosaic */}
+                {/* Right column - aligned with the mosaic */}
                 <ZoomableImage
                   src={heroExtendedImages[1].src}
                   alt={heroExtendedImages[1].alt}
@@ -87,7 +88,8 @@ export function HeroSection() {
                   height={heroExtendedImages[1].height}
                   sizes="(max-width: 1024px) 25vw, 300px"
                   zoomScale={heroExtendedImages[1].zoomScale}
-                  className="rounded-2xl shadow-lg"
+                  className="relative aspect-[3/4] self-start rounded-2xl shadow-lg"
+                  imageClassName="absolute inset-0 h-full w-full object-cover"
                 />
               </div>
             )}
